@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{1FECE6F8-6B97-42C9-B774-243E75CCE804}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Frontends", "Frontends", "{A0A8531C-5633-49F2-A550-0B90F83FC74E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{A5BBEF6E-D81D-4B7C-8539-948E336499D6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{3DAEBF85-50DE-4B29-A18F-32C5FED3A379}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarBook.Domain", "Core\CarBook.Domain\CarBook.Domain.csproj", "{8585AD18-F67E-4BF2-BBA0-F3B6EB803B7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Carbook.Persistence", "Infrastructure\Carbook.Persistence\Carbook.Persistence.csproj", "{3CBF1850-0BE6-4E5C-AFD7-C7611D5633A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarBook.WebApi", "Presentation\CarBook.WebApi\CarBook.WebApi.csproj", "{1F48E493-EDA8-46AF-8D71-6529F9636460}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarBook.Application", "Core\CarBook.Application\CarBook.Application.csproj", "{23333BE1-E800-4E90-B6F1-868850E96F99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarBook.WebUI", "Frontends\CarBook.WebUI\CarBook.WebUI.csproj", "{6FC3D836-D3D6-49A9-A2E1-DDF4F083E32D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarBookProject.Dto", "Frontends\CarBookProject.Dto\CarBookProject.Dto.csproj", "{465CF14A-6BD4-433E-8A42-9F474546FE5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8585AD18-F67E-4BF2-BBA0-F3B6EB803B7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8585AD18-F67E-4BF2-BBA0-F3B6EB803B7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8585AD18-F67E-4BF2-BBA0-F3B6EB803B7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8585AD18-F67E-4BF2-BBA0-F3B6EB803B7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3CBF1850-0BE6-4E5C-AFD7-C7611D5633A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CBF1850-0BE6-4E5C-AFD7-C7611D5633A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CBF1850-0BE6-4E5C-AFD7-C7611D5633A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CBF1850-0BE6-4E5C-AFD7-C7611D5633A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F48E493-EDA8-46AF-8D71-6529F9636460}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F48E493-EDA8-46AF-8D71-6529F9636460}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F48E493-EDA8-46AF-8D71-6529F9636460}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F48E493-EDA8-46AF-8D71-6529F9636460}.Release|Any CPU.Build.0 = Release|Any CPU
+		{23333BE1-E800-4E90-B6F1-868850E96F99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23333BE1-E800-4E90-B6F1-868850E96F99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23333BE1-E800-4E90-B6F1-868850E96F99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23333BE1-E800-4E90-B6F1-868850E96F99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6FC3D836-D3D6-49A9-A2E1-DDF4F083E32D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FC3D836-D3D6-49A9-A2E1-DDF4F083E32D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FC3D836-D3D6-49A9-A2E1-DDF4F083E32D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FC3D836-D3D6-49A9-A2E1-DDF4F083E32D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{465CF14A-6BD4-433E-8A42-9F474546FE5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{465CF14A-6BD4-433E-8A42-9F474546FE5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{465CF14A-6BD4-433E-8A42-9F474546FE5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{465CF14A-6BD4-433E-8A42-9F474546FE5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8585AD18-F67E-4BF2-BBA0-F3B6EB803B7B} = {1FECE6F8-6B97-42C9-B774-243E75CCE804}
+		{3CBF1850-0BE6-4E5C-AFD7-C7611D5633A7} = {A5BBEF6E-D81D-4B7C-8539-948E336499D6}
+		{1F48E493-EDA8-46AF-8D71-6529F9636460} = {3DAEBF85-50DE-4B29-A18F-32C5FED3A379}
+		{23333BE1-E800-4E90-B6F1-868850E96F99} = {1FECE6F8-6B97-42C9-B774-243E75CCE804}
+		{6FC3D836-D3D6-49A9-A2E1-DDF4F083E32D} = {A0A8531C-5633-49F2-A550-0B90F83FC74E}
+		{465CF14A-6BD4-433E-8A42-9F474546FE5B} = {A0A8531C-5633-49F2-A550-0B90F83FC74E}
+	EndGlobalSection
+EndGlobal

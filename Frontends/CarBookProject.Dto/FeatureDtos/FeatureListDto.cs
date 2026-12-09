@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CarBookProject.Dto.FeatureDtos
+{
+    public class FeatureListDto
+    {
+        public int FeatureId { get; set; }
+        public string Name { get; set; }
+        public bool IsSelected { get; set; } // View'da checkbox'ı kontrol etmek için entity eklenmeyecek
+    }
+}

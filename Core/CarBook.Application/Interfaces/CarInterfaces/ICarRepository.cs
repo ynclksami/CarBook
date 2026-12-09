@@ -1,0 +1,17 @@
+﻿using CarBook.Domain.Entities;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Runtime.ConstrainedExecution;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace CarBook.Application.Interfaces.CarInterfaces
+{
+    public interface ICarRepository
+    {
+        List<Car> GetCarListWithBrands();
+        //List<Car> GetCarLast5WithBrand();
+        public Car GetCarById(int id);
+    }
+}

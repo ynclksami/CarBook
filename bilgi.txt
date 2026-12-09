@@ -1,0 +1,7 @@
+Araçlarda Özellikler Features tablosundan çekiyor
+Açıklama Car tablosunda description dan alıyor
+Araç yorum ise Reviews tablosundan alıyor.
+
+yapılması gerekenler
+
+blog yorum resim avatar getirilecek yada id resim taşınacak
